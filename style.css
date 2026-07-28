@@ -1,0 +1,174 @@
+
+/* HEADER */
+
+.nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    
+}
+
+ul{
+    background-color: rgb(125, 84, 32);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    top: 0;
+    overflow: hidden;
+    width: 100%;
+    border: 2px solid  rgb(95, 60, 13);
+}
+
+li{
+    float: left;
+}
+
+a {
+    background-color: rgb(125, 84, 32) ;
+    color:  white ;
+    display: inline-block;
+    text-decoration: none;
+    padding: 15px 28px;
+    text-transform: uppercase;
+}
+
+a:hover {
+        color: burlywood;
+}
+
+
+/*   HERO SECTION   */
+
+
+#hero{
+    height: 90vh;
+    background-image: url(imags/photo-1600210491892-03d54c0aaf87.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    left: 0;
+    position: absolute;
+    top: 7%;
+}
+
+
+#hero-content {
+    text-align: center;
+
+}
+
+#hero-content h1{
+        color: rgb(95, 60, 13);
+        font-size: 40px;
+        text-transform: uppercase;
+        letter-spacing: 4px;
+} 
+
+#hero-content p{
+    margin: 7%;
+    font-size: 20px;
+    color: rgb(138, 80, 4);
+}
+
+
+#hero-content button{
+        color:  rgb(95, 60, 13);
+        padding: 18px 34px;
+        font-size: 20px;
+        text-decoration: none;
+            display: inline-block;
+            border: #D1A980;
+            border-radius: 10px;
+}
+
+#hero-content button:hover {
+            background-color: #D1A980;
+            color:white;
+}
+
+
+
+
+ /* *ABOUT SECTION */
+
+.about{
+    padding: 80px 0;
+}
+
+.container{
+    width: 85%;
+    margin: 0 auto;
+    
+}
+
+.berif{
+    float: left;
+    box-sizing: border-box;
+    padding-right: 40px;
+    margin-top: 18%;
+}
+
+.about-img{
+    float: right;
+    width: 40%;
+    box-sizing: border-box;
+
+}
+
+.about-img img{
+    width: 90%;
+    border-radius: 15px;
+    margin-top: 17%;
+    
+}
+
+.berif .spann{
+    font-size: 20px;
+    display: block;
+    margin-bottom: 15px;
+    color:  rgb(95, 60, 13);
+    letter-spacing: 2px;
+    font-weight: bolder;
+
+}
+
+.berif h2 {
+    font-size: 35px;
+    color:  rgb(95, 60, 13);
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.berif p{
+    color:  rgb(95, 60, 13);
+    font-size: 14px;
+    
+}
+
+/* FOOTER SECTION */
+
+footer{
+    background-color: #613911;
+    color: white;
+    text-align: center;
+    height: auto;
+    margin-top: 40%;
+}
+
+#footerr{
+    display: block;
+    padding: 60px 30px;
+}
+
+.sm-icon{
+    display: block;
+    padding: 40px 20px;
+
+}
+
+.sm-icon a{
+    display: inline-block;
+    margin: 0 ;
+}
+    
