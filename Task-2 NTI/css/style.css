@@ -1,0 +1,238 @@
+/** Global Style */
+:root {
+    --main-color: #D8576F
+}
+
+body {
+    font-family: "Nunito", sans-serif;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-family: "Montserrat", sans-serif;
+}
+
+.btn-main {
+    background-color: var(--main-color);
+    color: white;
+}
+
+.btn-main:hover {
+    background-color: #cd5369;
+    color: white;
+}
+
+.text-main {
+    color: var(--main-color);
+}
+
+.bg-main {
+    background-color: var(--main-color);
+}
+.top-25{
+    top: 25%;
+}
+/**Home  */
+#home{
+    background: linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)) , url(../imges/AI.png) center / cover; 
+}
+.btn-scroll-animate{
+    position: relative;
+    bottom: 30px;
+    animation: btn-scroll-animate 1s infinite alternate;
+}
+.btn-scroll-animate::after{
+    position: absolute;
+    content: '';
+    width: 25%;
+    height: 2px;
+    background-color: white;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+@keyframes  btn-scroll-animate{
+    0%{
+        bottom: 30px;
+    }
+    50%{ 
+        bottom: 60px;
+    }
+    75%{
+        bottom: 0px;
+    }
+    100%{
+        bottom: 30px;
+    }
+    
+}
+/* *navbar */
+.navbar-nav .nav-link.active{
+    color: var(--main-color) !important;
+    }
+
+    .navbar-nav .nav-link span{
+        position: relative;
+    }
+    .navbar-nav .nav-link span::after{
+        position: absolute;
+        content: '';
+        width: 0%;
+        height: 2px;
+        background-color: var(--main-color);
+        top: 100%;
+        left: 0;
+        transition: width .5s;
+    }
+    .navbar-nav .nav-link:hover span::after{
+        width: 100%;
+    }
+    .navbar-nav .nav-link.active span::after{
+        width: 100%;
+    }
+body:has([href="#home"].nav-link.active) nav.bg-light{
+    background-color: transparent !important;
+    backdrop-filter: blur(50px); 
+    position: absolute;
+
+}
+
+body:has([href="#home"].nav-link.active) a{
+    color: white;
+}
+body:not(:has([href="#home"].nav-link.active)) nav{
+animation: nav-animation 1s forwards;
+}
+@keyframes nav-animation {
+    from{
+        transform: translateY(10px);
+    }
+    to{
+        transform: translateY(0px);
+
+    }
+    
+}
+    /* *About */
+    .about-social{
+        width: 40px;
+        height: 40px;
+        
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 50%;
+        border: 2px solid;
+        cursor: pointer;
+        transition:all .3s ;
+    }
+    .about-social:hover{
+        border-color: var(--main-color);
+        color: var(--main-color);
+    }
+    /* *client */
+    .carousel-indicators [data-bs-target]{
+        background-color: var(--main-color);
+        padding-inline: 5px;
+        padding-block: 3px;
+        border-radius: 50px;
+        transition: all .5s;
+    }
+    .carousel-indicators [data-bs-target].active{
+    padding-inline: 20px;
+    }
+    .carousel-item p, .carousel-item img{
+        transform: scale(0);
+    }
+    .carousel-item.active img{
+        animation: carousel-item-scale .1s forwards;
+    }
+    .carousel-item.active p {
+        animation: carousel-item-scale .3s .1s forwards;
+    }
+@keyframes carousel-item-scale {
+    from{
+        transform: scale(0);
+    }
+    to{
+        transform: scale(1);
+
+    }
+}
+/* *service */
+.service-title h3{
+    position: relative;
+}
+.service-title h3::after{
+    position: absolute;
+    content: '';
+    width: 15%;
+    height: 2px;
+    background-color: var(--main-color);
+    top: calc(100% + 8px);
+    left: 50%;
+    transform: translate(-50%,-50%);
+    transition: all .5s;
+}
+#services .col-md-6:hover .service-title h3::after{
+width: 30%;
+}
+/* Works */
+.nav-pills .nav-link.active{
+    background-color: var(--main-color);
+    
+}
+.nav-pills .nav-link{
+    color:black ;
+    border-radius: 40px;
+}
+/* *Portfolio */
+#portfolio figure{
+    overflow: hidden;
+}
+#portfolio figcaption{
+    transform: translateY(100%);
+transition: all .5s;
+}
+#portfolio figcaption h3{
+transform: translateY(10px);
+opacity: 0;
+transition: all .5s .2s;
+}
+#portfolio figcaption p{
+transform: translateY(10px);
+opacity: 0;
+transition: all .5s .5s;
+
+}
+#portfolio figure:hover  figcaption{
+    transform: translateY(0);
+} 
+#portfolio figure:hover figcaption p{
+     transform: translateY(0);
+     opacity: 1;
+} 
+#portfolio figure:hover figcaption h3{
+     transform: translateY(0);
+     opacity: 1;
+} 
+.tab-content .col-lg-4{
+   animation: card-scale 1s forwards;
+    transform-origin: bottom;
+}
+@keyframes card-scale {
+    from{
+        transform: scale(0);
+    }
+    to{
+        transform: scale(1);
+    }
+    
+}
+/* *contact */
+.form-control:focus {
+    color: var(--bs-body-color);
+    background-color: var(--bs-body-bg);
+    border-color: var(--main-color);
+    outline: 0;
+    box-shadow: 0 0 0 1px var(--main-color);
+}

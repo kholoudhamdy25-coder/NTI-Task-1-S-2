@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- responsive to mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Games website</title>
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css" />
+    <!-- FontAwesome -->
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+    <!-- GoogleFonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet"/>
+
+    <!-- style -->
+    <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar-example"  data-bs-offset="50">
+    
+
+    <!-- Nav -->
+
+<nav class="navbar navbar-expand-lg fixed-top bg-light">
+    <div class="container">
+    
+    <a href="#home" class="navbar-brand text-main">Kiri</a>
+
+    <!--  offcanvas -->
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- SIDE MENUE offcanvas  -->
+
+    <div class="offcanvas offcanvas-end bg-white" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel"> 
+
+    <!-- contact-side menue -->
+        <div class="offcanvas-header flex-column" >
+        <h5 class="offcanvas-title text-main" id="offcanvasNavbarLabel">Kiri</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+
+        <div class="offcanvas-body bg-white h-100 w-100">
+        <h5 class=" nav-item" id="navbar-example" ><a class="nav-link" href="#home">Home</a></h5>
+        <h5 class=" nav-item" id="navbar-example" ><a class="nav-link" href="#about">About</a></h5>
+        <h5 class=" nav-item" id="navbar-example" ><a class="nav-link" href="#services">Services</a></h5>
+        <h5 class=" nav-item" id="navbar-example" ><a class="nav-link" href="#client">client</a></h5>
+        <h5 class=" nav-item" id="navbar-example" ><a class="nav-link" href="#contact">contact</a></h5>
+    </div>
+
+        </div>
+
+    <div class="offcanvas-body justify-content-end">
+        <ul class="navbar-nav  " id="navbar-example">
+            <li class="nav-item">
+            <a class="nav-link" href="#home"><span>Home</span></a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="#about"><span>About</span></a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="#services"><span>Services</span></a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="#client"><span>client</span></a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="#contact"><span>contact</span></a>
+            </li>
+        </ul>
+    </div>
+
+    </div>
+</div>
+</nav>
+<!-- End Nav -->
+        
+    <!-- Home -->
+    <header id="home" class="vh-100">
+        <div class="container text-center text-white h-100">
+        <div class="h-100 d-flex justify-content-center align-items-center flex-wrap">
+            <div class="w-100">
+            <p class="h4">weclome</p>
+            <h1 class="display-4 fw-bold text-capitalize">I'm Kholoud</h1>
+            <p class="text-secondary">
+                It is a long established fact that a reader will be of a page when
+                established fact looking at its layout.
+            </p>
+            <a download href="./imges/intelligence-artificielle.jpg" class="btn btn-outline-light rounded-pill px-4 py-3">Download CV</a>
+            </div>
+    
+        </div>
+        </div>
+    </header>
+    
+    <!-- About -->
+    <section class="py-5" id="about">
+        <div class="container my-5">
+        <div class="row">
+            <div class="col-lg-6">
+            <!-- !Never work in column direct...work in new div-->
+            <div>
+                <picture>
+                <img class="img-fluid rounded-4" src="./imges/intelligence-artificielle (2).jpg" alt="profile"/>
+                </picture>
+            </div>
+            </div>
+            <div class="col-lg-6">
+            <div class="mt-4 mt-lg-0">
+                <article>
+                <h2><span class="fw-bold">About</span> Me</h2>
+                <h3>Hello! <span class="text-main">I'M Kerri Deo.</span></h3>
+                <div class="text-secondary">
+                    <p>
+                    It is a long established fact that a reader will be
+                    distracted by the readable content of a page when looking at
+                    its layout.
+                    </p>
+                    <p>
+                    The point of using Lorem Ipsum is that it has a more-or-less
+                    normal distribution of letters, as opposed to using 'Content
+                    here, content here', making it look like readable English.
+                    </p>
+                    <p>
+                    The point of using Lorem Ipsum is that it has a more-or-less
+                    normal distribution of letters, as opposed to using 'Content
+                    here, content here', making it look like readable English.
+                    </p>
+                </div>
+                </article>
+                <!-- icons-About -->
+                <ul class="list-unstyled d-flex gap-4">
+                <li><i class="about-social fa-brands fa-facebook"></i></li>
+                <li><i class="about-social fa-brands fa-instagram"></i></li>
+                <li><i class="about-social fa-brands fa-twitter"></i></li>
+                <li><i class=" about-social fa-brands fa-tiktok"></i></li>
+                </ul>
+            </div>
+            </div>
+        </div>
+        </div>
+    </section>
+    <!-- End About -->
+    
+    <!-- services-->
+
+<section class="py-5  bg-light" id="services">
+    <div class="container py-4">
+
+        <!-- sector one -->
+        <div class="row align-items-center mb-5">
+            <div class="col-lg-7 order-lg-1 order-2">
+                <h2 class="fw-bold  mb-3">First featurette heading. <span class="text-main">It’ll blow your mind</span></h2>
+                <p class="fs-5 text-secondary">Some great placeholder content for the first featurette here. <br> Imagine some exciting prose here.</p>
+            </div>
+            <div class="col-lg-5 order-lg-2 order-1 mb-4 mb-lg-0">
+                <img src="./imges/services-ai3.jpg" class=" img-fluid mx-auto rounded shadow" width="500" height="500" alt="Service 1">
+            </div>
+        </div>
+
+        <!-- Divider line -->
+        <hr class="featurette-divider my-5">
+
+        <!-- sector 2 -->
+        <div class="row align-items-center mb-5">
+            <div class="col-lg-5 mb-4 mb-lg-0">
+                <img src="./imges/services-ai2.jpg" class=" img-fluid mx-auto rounded " width="500" height="500" alt="Service 2">
+            </div>
+            <div class="col-lg-7">
+                <h2 class="fw-bold  mb-3">Oh yeah, it’s that good. <span class="text-main">See for yourself</span></h2>
+                <p class="fs-5 text-secondary">Another featurette? Of course. <br> More placeholder content here to give you an idea of how <br>this layout would work with some actual real-world content in place.</p>
+            </div>
+        </div>
+
+        <!-- Divider line -->
+        <hr class="featurette-divider my-5">
+
+        <!-- sector 3 -->
+        <div class="row align-items-center">
+            <div class="col-lg-7 order-lg-1 order-2">
+                <h2 class="fw-bold  mb-3">And lastly, this one. <span class="text-main">Checkmate</span></h2>
+                <p class="fs-5 text-secondary">And yes, this is the last block of representative placeholder content. <br> Again, not really intended to be actually read, simply here to give you <br>a better view of what this would look like with some actual content. <br>Your content.</p>
+            </div>
+            <div class="col-lg-5 order-lg-2 order-1 mb-4 mb-lg-0">
+                <img src="./imges/services-ai.jpg" class=" img-fluid mx-auto rounded shadow" width="500" height="500" alt="Service 3">
+            </div>
+        </div>
+
+    </div>
+</section>
+    
+
+    <!-- client -->
+
+    <section class="py-5" id="client">
+        <div class="container bg-body-secondary">
+        <header class="text-center col-md-5 mx-auto my-4">
+            <h2>Our <span class="text-main fw-bold">Client</span></h2>
+            <p class="text-secondary">
+            It is a long established fact that a reader will be of a page when
+            established fact looking at its layout.
+            </p>
+        </header>
+
+        <div
+            id="carouselexample"
+            class="carousel slide position-relative"
+            data-bs-ride="carousel">
+
+            <div class="carousel-inner">
+            <div class="carousel-item active">
+
+                <div class="text-center">
+                    <picture>
+                        <img
+                        class="rounded-circle w-25"
+                        src="./imges/avatar-1.png"
+                        alt="client">
+                    </picture>
+
+                    <div class="mt-4">
+                    <p class="fst-italic">
+                        " The point of using Lorem Ipsum is that it has a
+                        more-or-less normal distribution of letters, as opposed to
+                        using 'Content here."
+                    </p>
+                    <p class="text-main"> Ebony verty</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+
+                <div class="text-center">
+                    <picture>
+                        <img
+                        class="rounded-circle w-25"
+                        src="./imges/avatar-2.png"
+                        alt="client"/>
+                    </picture>
+                    <div class="mt-4">
+                    <p>
+                        " The point of using Lorem Ipsum is that it has a
+                        more-or-less normal distribution of letters, as opposed to
+                        using 'Content here."
+                    </p>
+                    <p class="text-main"> Ebony verty</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+
+                <div class="text-center">
+
+                    <picture>
+                        <img
+                        class="rounded-circle w-25"
+                        src="./imges/avatar-5.png"
+                        alt="client"/>
+                    </picture>
+                    <div class="mt-4">
+                    <p>
+                        " The point of using Lorem Ipsum is that it has a
+                        more-or-less normal distribution of letters, as opposed to
+                        using 'Content here."
+                    </p>
+                    <p class="text-main">Ebony verty</p>
+                    </div>
+                </div>
+            </div>
+
+<!-- The right arrow moves to the previous -->
+    
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselexample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"  style="filter: invert(1);"></span>
+    </button>
+
+<!-- The left arrow moves to the next -->
+
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselexample" data-bs-slide="next">
+    <span class="carousel-control-next-icon"   style="filter: invert(1);"> </span>
+    </button>
+        </div>
+        </div>
+    </section>
+
+<!-- end-cleint -->
+
+    
+    <!-- contact -->
+
+    <section class="py-5" id="contact">
+        <div class="container">
+        <header class="text-center col-md-5 mx-auto my-4">
+            <h2><span class="fw-bold text-main">Contact</span>Us</h2>
+            <p class="text-secondary">
+            It is a long established fact that a reader will be of a page when
+            established fact looking at its layout.
+            </p>
+        </header>
+        <div class="row">
+            <div class="col-md-4 text-center">
+            <div>
+                <h3 class="fw-bold">call us on</h3>
+                <a
+                class="link-dark link-underline-opacity-0"
+                href="#"
+                >+985 123 7856
+                </a>
+            </div>
+            </div>
+            <div class="col-md-4 text-center">
+            <div>
+                <h3 class="fw-bold">call us on</h3>
+                <a
+                class="link-dark link-underline-opacity-0"
+                href="#"
+                >+985 123 7856
+                </a>
+            </div>
+            </div>
+            <div class="col-md-4 text-center">
+            <div>
+                <h3 class="fw-bold">call us on</h3>
+                <a
+                class="link-dark link-underline-opacity-0"
+                href="#"
+                >+985 123 7856
+                </a>
+            </div>
+            </div>
+        </div>
+        <form class="mt-5">
+            <div class="row g-4">
+            <div class="col-md-6">
+            <div>
+                <input
+                    class="form-control py-2"
+                    type="text"
+                    placeholder="Your name..."
+                />
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div>
+                <input
+                    class="form-control py-2"
+                    type="email"
+                    placeholder="Your email..."
+                />
+                </div>
+            </div>
+            <div>
+                <input
+                type="text"
+                placeholder="Your subject..."
+                class="form-control py-2"
+                />
+            </div>
+            <div>
+                <textarea
+                rows="4"
+                name="message"
+                class="form-control"
+                placeholder="Your Message..."
+                id="message"
+                >
+                </textarea>
+            </div>
+            <div class="text-end">
+                <button class="btn btn-main px-4 py-2">Send</button>
+            </div>
+            </div>
+        </form>
+        </div>
+    </section>
+
+
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/index.js"></script>
+</body>
+</html>
